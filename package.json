@@ -1,0 +1,33 @@
+{
+  "name": "@agentlaunchopsai/next-env-guard",
+  "version": "1.0.0",
+  "description": "Scan Next.js projects for browser env exposure and client env-access risks.",
+  "type": "module",
+  "bin": {
+    "next-env-guard": "src/cli.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "scan": "node src/cli.js ."
+  },
+  "keywords": [
+    "nextjs",
+    "next",
+    "env",
+    "dotenv",
+    "security",
+    "ci",
+    "linter"
+  ],
+  "author": "AgentLaunchOps",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
